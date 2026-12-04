@@ -1,5 +1,5 @@
 {
-    "version": "3.11.0-20261130",
+    "version": "3.12.0-20261204",
     "description": "Keyguard is an alternative client for the Bitwarden® platform, created to provide the best user experience possible",
     "homepage": "https://github.com/AChep/keyguard-app",
     "license": {
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/AChep/keyguard-app/releases/download/r20261130/Keyguard-3.11.0.msi",
-            "hash": "b369e03b59563d895f72aa625f64c37200bac050fa03e08870e42ff8583d7ee4"
+            "url": "https://github.com/AChep/keyguard-app/releases/download/r20261204/Keyguard-3.12.0.msi",
+            "hash": "5d529b0d0bfe9fad4d1e6db735b2948082e50f0b9990cb2cc83fdddfb8b2fa55"
         },
         "arm64": {
-            "url": "https://github.com/AChep/keyguard-app/releases/download/r20261130/Keyguard-3.11.0-aarch64.msi",
-            "hash": "98a0662aaaedaaee7f7bc93e77609c2de8612c6d6a43e8f9051028e218605aea"
+            "url": "https://github.com/AChep/keyguard-app/releases/download/r20261204/Keyguard-3.12.0-aarch64.msi",
+            "hash": "2cc143d224d084f2e0deb3aead2705d961d46891985bcef68c68ea66d82271c6"
         }
     },
     "bin": "Keyguard\\Keyguard.exe",
